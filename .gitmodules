@@ -1,0 +1,3 @@
+[submodule "SyncModulesCpp"]
+	path = SyncModulesCpp
+	url = git@github.com:paulviville/SyncModulesCpp.git
